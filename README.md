@@ -346,7 +346,7 @@ Add dependency (Maven):
 <dependency>
     <groupId>kiss.gossr</groupId>
     <artifactId>gossr-kotlin</artifactId>
-    <version>1.0.0-spring-boot-2</version>
+    <version>1.0.5-spring-boot-2</version>
 </dependency>
 ```
 
