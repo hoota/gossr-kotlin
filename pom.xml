@@ -5,7 +5,7 @@
 
     <groupId>kiss.gossr</groupId>
     <artifactId>gossr-kotlin</artifactId>
-    <version>1.0.4-spring-boot-3</version>
+    <version>1.0.5-spring-boot-3</version>
     <packaging>jar</packaging>
 
     <name>gossr-kotlin</name>
@@ -19,9 +19,7 @@
         <kotlin.code.style>official</kotlin.code.style>
         <kotlin.compiler.jvmTarget>11</kotlin.compiler.jvmTarget>
         <kotlin.version>1.9.25</kotlin.version>
-        <spring.version>6.2.1</spring.version>
-        <spring.security.version>6.4.2</spring.security.version>
-        <tomcat.version>10.1.34</tomcat.version>
+        <spring.version>6.2.19</spring.version>
     </properties>
 
     <repositories>
