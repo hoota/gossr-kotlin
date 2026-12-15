@@ -33,9 +33,9 @@ After each merge, run `mvn clean test` to verify.
 
 ### Handling merge conflicts
 
-During propagation, `pom.xml` will almost certainly conflict because each branch has different versions (Kotlin, Spring, Tomcat, artifact version) while sharing the same structure. When resolving:
+During propagation, `pom.xml` will almost certainly conflict because each branch has different versions (Kotlin, Spring, Servlet API, artifact version) while sharing the same structure. When resolving:
 
-- Keep the **target branch's** version numbers (Spring, Tomcat, artifact version)
+- Keep the **target branch's** version numbers (Spring, Servlet API, artifact version)
 - Apply the **structural changes** from the source branch (new dependencies, plugin changes, etc.)
 - Never blindly accept either side — read the diff carefully
 
